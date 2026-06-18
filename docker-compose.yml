@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  bot:
+    build: .
+    environment:
+      NODE_ENV: production
+    volumes:
+      - ./auth:/app/auth
+      - ./jobs:/app/jobs
+      - ./outputs:/app/outputs
+      - ./watches:/app/watches
+      - ./reports:/app/reports
+      - ./cache:/app/cache
+      - ./locales:/app/locales
+      - ./.env:/app/.env
